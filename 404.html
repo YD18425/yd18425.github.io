@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found</title><meta name="robots" content="noindex">
+<script>
+(function () {
+  var p = location.pathname;
+  if (/^\/calc2-viz(\/|$)/i.test(p)) {
+    location.replace("/Math102/viz" + p.replace(/^\/calc2-viz/i, "") + location.search + location.hash);
+  }
+})();
+</script>
+</head><body style="font-family: system-ui, sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1rem;">
+<h1>Page not found</h1>
+<p>This address does not exist. Course pages: <a href="/Math102/">MATH 102</a>.</p>
+</body></html>
